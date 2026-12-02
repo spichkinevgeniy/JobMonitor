@@ -43,7 +43,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER?Variable is not set}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD?Variable is not set}
       OPENROUTER_API_KEY: ${OPENROUTER_API_KEY?Variable is not set}
-      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-google/gemini-2.5-flash}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-google/gemini-3.5-flash-lite}
       OPENROUTER_APP_TITLE: ${OPENROUTER_APP_TITLE:-jobmonitor}
       JEV_MODEL: ${JEV_MODEL:-typesafe/jev-1.13}
       JEV_GATE_ENABLED: ${JEV_GATE_ENABLED:-true}

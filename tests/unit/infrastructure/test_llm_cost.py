@@ -20,7 +20,7 @@ from app.infrastructure.observability.service import (
     PrometheusObservabilityService,
 )
 
-MODEL = "google/gemini-2.5-flash"
+MODEL = "google/gemini-3.5-flash-lite"
 
 
 class FakeStore:
