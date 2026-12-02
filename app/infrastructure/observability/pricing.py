@@ -27,6 +27,7 @@ class ModelPrice:
 # Запись в кэш у Gemini — это только хранение: $1 за миллион токенов в час,
 # за 5 минут 0.0833. У OpenAI запись бесплатна.
 PRICES: dict[str, ModelPrice] = {
+    "google/gemini-3.5-flash-lite": ModelPrice(0.30, 2.50, 0.03, 0.083333),
     "google/gemini-2.5-flash": ModelPrice(0.30, 2.50, 0.03, 0.083333),
     "google/gemini-2.5-flash-lite": ModelPrice(0.10, 0.40, 0.01, 0.083333),
     "openai/gpt-5-nano": ModelPrice(0.05, 0.40, 0.005, 0.0),

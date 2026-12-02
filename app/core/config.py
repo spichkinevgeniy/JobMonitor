@@ -37,7 +37,7 @@ class BaseAppSettings(BaseSettings):
     POSTGRES_DB: str = ""
 
     OPENROUTER_API_KEY: str
-    OPENROUTER_MODEL: str = "google/gemini-2.5-flash"
+    OPENROUTER_MODEL: str = "google/gemini-3.5-flash-lite"
     OPENROUTER_APP_TITLE: str = "jobmonitor"
 
     # Фильтр Jev перед Gemini: тексты, где Jev даёт вакансии меньше порога, в
